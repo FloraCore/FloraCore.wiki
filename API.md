@@ -11,6 +11,8 @@ depend: [ FloraCore ]
 
 ### 您也可以将FloraCore作为Maven的依赖项加入：
 
+下面例举了一些常用的依赖项
+
 ````xml
 <repositories>
   <repository>
