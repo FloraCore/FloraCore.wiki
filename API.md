@@ -5,8 +5,11 @@
 ````yml
 depend: [ FloraCore ]
 ````
+### 最新版本
 
-您也可以将FloraCore作为Maven的依赖项加入：
+[![JitPack](https://jitpack.io/v/FloraCore/FloraCore.svg)](https://jitpack.io/#FloraCore/FloraCore)
+
+### 您也可以将FloraCore作为Maven的依赖项加入：
 
 ````xml
 <repositories>
@@ -17,11 +20,11 @@ depend: [ FloraCore ]
 </repositories>
 
 <dependencies>
-  ...
+    compileOnly 'com.comphenix.protocol:ProtocolLib:5.0.0'
 </dependencies>
 ````
 
-或者使用gradle的maven依赖性：
+### 或者使用gradle的maven依赖性：
 
 ```gradle
 repositories {
