@@ -9,6 +9,17 @@ depend: [ FloraCore ]
 
 [![JitPack](https://jitpack.io/v/FloraCore/FloraCore.svg)](https://jitpack.io/#FloraCore/FloraCore)
 
+### 模块列表
+
+- **api**: 根API
+- **bukkit-api**: Bukkit API
+- **bukkit**: Bukkit插件
+- **bungee-api**: Bungee API
+- **bungee**: Bungee插件
+- **common-loader-utils**: 插件加载器
+- **bukkit-loader**: Bukkit 插件编译器
+- **bungee-loader**: Bungee 插件编译器
+
 ### 您也可以将FloraCore作为Maven的依赖项加入：
 
 下面例举了一些常用的依赖项
@@ -25,42 +36,14 @@ depend: [ FloraCore ]
   <!--根API-->
   <dependency>
     <groupId>com.github.floracore.floracore</groupId>
-    <artifactId>api</artifactId>
+    <artifactId></artifactId>
     <version>LATEST-VERSION</version>
     <scope>provided</scope>
   </dependency>
-  <!--Bukkit API-->
+  <!--其它模块-->
   <dependency>
     <groupId>com.github.floracore.floracore</groupId>
-    <artifactId>bukkit-api</artifactId>
-    <version>LATEST-VERSION</version>
-    <scope>provided</scope>
-  </dependency>
-  <!--Bukkit Plugin-->
-  <dependency>
-    <groupId>com.github.floracore.floracore</groupId>
-    <artifactId>bukkit</artifactId>
-    <version>LATEST-VERSION</version>
-    <scope>provided</scope>
-  </dependency>
-  <!--Bungee API-->
-  <dependency>
-    <groupId>com.github.floracore.floracore</groupId>
-    <artifactId>bungee-api</artifactId>
-    <version>LATEST-VERSION</version>
-    <scope>provided</scope>
-  </dependency>
-  <!--Bungee Plugin-->
-  <dependency>
-    <groupId>com.github.floracore.floracore</groupId>
-    <artifactId>bungee</artifactId>
-    <version>LATEST-VERSION</version>
-    <scope>provided</scope>
-  </dependency>
-  <!--Common-->
-  <dependency>
-    <groupId>com.github.floracore.floracore</groupId>
-    <artifactId>common</artifactId>
+    <artifactId>MODULE</artifactId>
     <version>LATEST-VERSION</version>
     <scope>provided</scope>
   </dependency>
@@ -79,16 +62,8 @@ repositories {
 dependencies {
     // 根API
     compileOnly 'com.github.floracore.floracore:api:LATEST-VERSION'
-    // Bukkit API
-    compileOnly 'com.github.floracore.floracore:bukkit-api:LATEST-VERSION'
-    // Bukkit Plugin
-    compileOnly 'com.github.floracore.floracore:bukkit:LATEST-VERSION'
-    // Bungee API
-    compileOnly 'com.github.floracore.floracore:bungee-api:LATEST-VERSION'
-    // Bungee Plugin
-    compileOnly 'com.github.floracore.floracore:bungee:LATEST-VERSION'
-    // Common
-    compileOnly 'com.github.floracore.floracore:common:LATEST-VERSION'
+    // 其它模块
+    compileOnly 'com.github.floracore.floracore:MODULE:LATEST-VERSION'
     ...
 }
 ```
