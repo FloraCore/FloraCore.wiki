@@ -20,7 +20,48 @@ depend: [ FloraCore ]
 </repositories>
 
 <dependencies>
-    
+  <!--根API-->
+  <dependency>
+    <groupId>com.github.floracore.floracore</groupId>
+    <artifactId>api</artifactId>
+    <version>LATEST-VERSION</version>
+    <scope>provided</scope>
+  </dependency>
+  <!--Bukkit API-->
+  <dependency>
+    <groupId>com.github.floracore.floracore</groupId>
+    <artifactId>bukkit-api</artifactId>
+    <version>LATEST-VERSION</version>
+    <scope>provided</scope>
+  </dependency>
+  <!--Bukkit Plugin-->
+  <dependency>
+    <groupId>com.github.floracore.floracore</groupId>
+    <artifactId>bukkit</artifactId>
+    <version>LATEST-VERSION</version>
+    <scope>provided</scope>
+  </dependency>
+  <!--Bungee API-->
+  <dependency>
+    <groupId>com.github.floracore.floracore</groupId>
+    <artifactId>bungee-api</artifactId>
+    <version>LATEST-VERSION</version>
+    <scope>provided</scope>
+  </dependency>
+  <!--Bungee Plugin-->
+  <dependency>
+    <groupId>com.github.floracore.floracore</groupId>
+    <artifactId>bungee</artifactId>
+    <version>LATEST-VERSION</version>
+    <scope>provided</scope>
+  </dependency>
+  <!--Common-->
+  <dependency>
+    <groupId>com.github.floracore.floracore</groupId>
+    <artifactId>common</artifactId>
+    <version>LATEST-VERSION</version>
+    <scope>provided</scope>
+  </dependency>
 </dependencies>
 ````
 
