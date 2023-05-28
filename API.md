@@ -20,11 +20,13 @@ depend: [ FloraCore ]
 </repositories>
 
 <dependencies>
-    compileOnly 'com.comphenix.protocol:ProtocolLib:5.0.0'
+    
 </dependencies>
 ````
 
 ### 或者使用gradle的maven依赖性：
+
+下面例举了一些常用的依赖项
 
 ```gradle
 repositories {
@@ -32,6 +34,18 @@ repositories {
 }
 
 dependencies {
+    // 根API
+    compileOnly 'com.github.floracore.floracore:api:LATEST-VERSION'
+    // Bukkit API
+    compileOnly 'com.github.floracore.floracore:bukkit-api:LATEST-VERSION'
+    // Bukkit Plugin
+    compileOnly 'com.github.floracore.floracore:bukkit:LATEST-VERSION'
+    // Bungee API
+    compileOnly 'com.github.floracore.floracore:bungee-api:LATEST-VERSION'
+    // Bungee Plugin
+    compileOnly 'com.github.floracore.floracore:bungee:LATEST-VERSION'
+    // Common
+    compileOnly 'com.github.floracore.floracore:common:LATEST-VERSION'
     ...
 }
 ```
