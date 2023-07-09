@@ -36,7 +36,7 @@ depend: [ FloraCore ]
   <!--根API-->
   <dependency>
     <groupId>com.github.floracore.floracore</groupId>
-    <artifactId>MODULE</artifactId>
+    <artifactId>api</artifactId>
     <version>LATEST-VERSION</version>
     <scope>provided</scope>
   </dependency>
